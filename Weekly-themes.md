@@ -7,13 +7,13 @@ A curated list of weekly UI design + development themes to help master interface
 ## 🧠 Foundational UI Themes
 > Core building blocks for any interface.
 
-1. **Authentication & Onboarding**
-2. **Buttons & Toggles**
-3. **Forms & Inputs**
-4. **Navigation & Menus**
-5. **Modals, Alerts & Toasts**
-6. **Cards & List Views**
-7. **Typography & Layout Grids**
+1. **Buttons & Toggles**
+2. **Forms & Inputs**
+3. **Navigation & Menus**
+4. **Modals, Alerts & Toasts**
+5. **Cards & List Views**
+6. **Typography & Layout Grids**
+7. **Authentication & Onboarding**
 8. **User Profiles & Settings**
 
 ---
