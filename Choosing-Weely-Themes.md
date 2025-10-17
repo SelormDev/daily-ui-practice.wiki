@@ -1,5 +1,3 @@
-## Choosing Weekly Theme
-
 The themes are designed to ensure that they cover all major areas of UI/UX. The choice should be based on current skill gap, career goals, or simply a desire for fun and challenge.
 
 | Strategy | How to Choose | Example |
